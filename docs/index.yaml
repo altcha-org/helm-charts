@@ -2,8 +2,17 @@ apiVersion: v1
 entries:
   sentinel:
   - apiVersion: v2
+    appVersion: 1.46.1
+    created: "2026-12-24T07:35:13.96127+07:00"
+    description: A Helm chart for ALTCHA Sentinel
+    digest: 536f90ffb3945f2ece081245d690a39132edf36a10a7a9d95f3791c7744ea16b
+    name: sentinel
+    urls:
+    - https://altcha-org.github.io/helm-charts/sentinel-0.46.1.tgz
+    version: 0.46.1
+  - apiVersion: v2
     appVersion: 1.46.0
-    created: "2026-12-23T19:33:09.086481+07:00"
+    created: "2026-12-24T07:35:13.961044+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 41c98b0b84de50e2d530020057c8cae829929061b668137c9938d6f34aca5ae3
     name: sentinel
@@ -12,7 +21,7 @@ entries:
     version: 0.46.0
   - apiVersion: v2
     appVersion: 1.45.0
-    created: "2026-12-23T19:33:09.085967+07:00"
+    created: "2026-12-24T07:35:13.960561+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: cbd943e59b252a6819b2b858b710d670f5ac58404771babec99cd756af4580b7
     name: sentinel
@@ -21,7 +30,7 @@ entries:
     version: 0.45.0
   - apiVersion: v2
     appVersion: 1.44.0
-    created: "2026-12-23T19:33:09.085276+07:00"
+    created: "2026-12-24T07:35:13.96024+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 09a28eb7c76df2de3e8383ab853404f2f00a4a019c1d612b1dbf9c33ed673302
     name: sentinel
@@ -30,7 +39,7 @@ entries:
     version: 0.44.0
   - apiVersion: v2
     appVersion: 1.43.0
-    created: "2026-12-23T19:33:09.084901+07:00"
+    created: "2026-12-24T07:35:13.959856+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 620958863a8c87dc01279a0c02bdfa7cc0693816166fb12880e8f46cb2cd1aaa
     name: sentinel
@@ -39,7 +48,7 @@ entries:
     version: 0.43.0
   - apiVersion: v2
     appVersion: 1.42.0
-    created: "2026-12-23T19:33:09.084519+07:00"
+    created: "2026-12-24T07:35:13.959547+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: f5a5c5b0d43c42d91c988da9e5b49324f9e7f6de741536ffcc22b3a54dff8060
     name: sentinel
@@ -48,7 +57,7 @@ entries:
     version: 0.42.0
   - apiVersion: v2
     appVersion: 1.41.1
-    created: "2026-12-23T19:33:09.084008+07:00"
+    created: "2026-12-24T07:35:13.959212+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: b681c85939d90c701c86f8a68ac8e57911b43c1fcb5dffe7bc25f68fc3b35b00
     name: sentinel
@@ -57,7 +66,7 @@ entries:
     version: 0.41.1
   - apiVersion: v2
     appVersion: 1.41.0
-    created: "2026-12-23T19:33:09.083617+07:00"
+    created: "2026-12-24T07:35:13.95884+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: d782ec1be8f33d0fd50c62d90bee346fcbec1daa2ea6e0c33570ecdd34a61705
     name: sentinel
@@ -66,7 +75,7 @@ entries:
     version: 0.41.0
   - apiVersion: v2
     appVersion: 1.40.0
-    created: "2026-12-23T19:33:09.083224+07:00"
+    created: "2026-12-24T07:35:13.958456+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 1f41f12db9a113dfaeb37dd0024f66e751f11042648c9cb4ad42bf732f6b152b
     name: sentinel
@@ -75,7 +84,7 @@ entries:
     version: 0.40.0
   - apiVersion: v2
     appVersion: 1.39.1
-    created: "2026-12-23T19:33:09.082509+07:00"
+    created: "2026-12-24T07:35:13.957815+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 2814942dddcca78c3a5965f4faa8bb5788b62cf4410c4d47008e7516b891a591
     name: sentinel
@@ -84,7 +93,7 @@ entries:
     version: 0.39.1
   - apiVersion: v2
     appVersion: 1.39.0
-    created: "2026-12-23T19:33:09.082132+07:00"
+    created: "2026-12-24T07:35:13.957447+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: eacd917074f2da26926f532063f7287fd64107ca85c666cb9f9973aa1297f124
     name: sentinel
@@ -93,7 +102,7 @@ entries:
     version: 0.39.0
   - apiVersion: v2
     appVersion: 1.38.1
-    created: "2026-12-23T19:33:09.081721+07:00"
+    created: "2026-12-24T07:35:13.957098+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 38ac6e307a822ba35bcd0fda17de3ba8bc8319ed4fd91bcebc7766112ec89736
     name: sentinel
@@ -102,7 +111,7 @@ entries:
     version: 0.38.1
   - apiVersion: v2
     appVersion: 1.37.0
-    created: "2026-12-23T19:33:09.080797+07:00"
+    created: "2026-12-24T07:35:13.956683+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 7120a61adc76566a9e4fa859525cf430792662dd26f191c530d010ea77df8826
     name: sentinel
@@ -111,7 +120,7 @@ entries:
     version: 0.37.0
   - apiVersion: v2
     appVersion: 1.36.0
-    created: "2026-12-23T19:33:09.079672+07:00"
+    created: "2026-12-24T07:35:13.956181+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 807e85a7590eab313f2e9775080be6ab7dd4436fb016f67ce98ecdbeb93b3814
     name: sentinel
@@ -120,7 +129,7 @@ entries:
     version: 0.36.0
   - apiVersion: v2
     appVersion: 1.35.0
-    created: "2026-12-23T19:33:09.079219+07:00"
+    created: "2026-12-24T07:35:13.955479+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: b2ccd9a4296e9f1f482a04d5c94a76a50fc2602ace73283fd1081b6a03378bb0
     name: sentinel
@@ -129,7 +138,7 @@ entries:
     version: 0.35.0
   - apiVersion: v2
     appVersion: 1.34.0
-    created: "2026-12-23T19:33:09.078811+07:00"
+    created: "2026-12-24T07:35:13.954952+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: ea5b3c0e980ee65a197e484e43d3f5c873730191c3026c7469007a32bd445d7e
     name: sentinel
@@ -138,7 +147,7 @@ entries:
     version: 0.34.0
   - apiVersion: v2
     appVersion: 1.33.0
-    created: "2026-12-23T19:33:09.078324+07:00"
+    created: "2026-12-24T07:35:13.954603+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 772fb7e0875dbd9c49abd53429fada688bebafada859bb883780651d5364537b
     name: sentinel
@@ -147,7 +156,7 @@ entries:
     version: 0.33.0
   - apiVersion: v2
     appVersion: 1.32.0
-    created: "2026-12-23T19:33:09.077643+07:00"
+    created: "2026-12-24T07:35:13.954247+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 45bef8644cca273d0106e5872d21c9d98c8ff468e5b8e0e7750932907b4c1483
     name: sentinel
@@ -156,7 +165,7 @@ entries:
     version: 0.32.0
   - apiVersion: v2
     appVersion: 1.31.2
-    created: "2026-12-23T19:33:09.077144+07:00"
+    created: "2026-12-24T07:35:13.953899+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: fb5553101cbd49a033fdea1fffd3791add56c2c46c6c184eadf3e9210c026fda
     name: sentinel
@@ -165,7 +174,7 @@ entries:
     version: 0.31.2
   - apiVersion: v2
     appVersion: 1.31.1
-    created: "2026-12-23T19:33:09.076814+07:00"
+    created: "2026-12-24T07:35:13.953539+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 285f92ff0d1eb5a827ca8e2cc78a8b2da53ef90c8ac5d398706e62eccf12d72c
     name: sentinel
@@ -174,7 +183,7 @@ entries:
     version: 0.31.1
   - apiVersion: v2
     appVersion: 1.31.0
-    created: "2026-12-23T19:33:09.076432+07:00"
+    created: "2026-12-24T07:35:13.953186+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: efecd1b2e3b6b51b5eb26ea9ce40b4f0374eecf1eaca392cbf21c8c55ef4fac5
     name: sentinel
@@ -183,7 +192,7 @@ entries:
     version: 0.31.0
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-23T19:33:09.076072+07:00"
+    created: "2026-12-24T07:35:13.952789+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 9deaf0548318484366f65b2baf77cd12e16d6db4d234a69e2ad5af899ed048f1
     name: sentinel
@@ -192,7 +201,7 @@ entries:
     version: 0.30.0
   - apiVersion: v2
     appVersion: 1.29.0
-    created: "2026-12-23T19:33:09.075353+07:00"
+    created: "2026-12-24T07:35:13.951998+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 7cd13b784ab2df4c212f9c2c83347d33a0691b8b8b94bcc81c1985feaa2a88ef
     name: sentinel
@@ -201,7 +210,7 @@ entries:
     version: 0.29.0
   - apiVersion: v2
     appVersion: 1.28.1
-    created: "2026-12-23T19:33:09.074964+07:00"
+    created: "2026-12-24T07:35:13.951609+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 0e1a1260e5bd929cef7edad5d415786dcab73da82f26efc9e340cf2c39b30a96
     name: sentinel
@@ -210,7 +219,7 @@ entries:
     version: 0.28.1
   - apiVersion: v2
     appVersion: 1.28.0
-    created: "2026-12-23T19:33:09.074604+07:00"
+    created: "2026-12-24T07:35:13.95119+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: c8d5c65f13b4ded2865bf8250330df157faaaa35ecc4321d299c4b01e1b833b5
     name: sentinel
@@ -219,7 +228,7 @@ entries:
     version: 0.28.0
   - apiVersion: v2
     appVersion: 1.27.0
-    created: "2026-12-23T19:33:09.074257+07:00"
+    created: "2026-12-24T07:35:13.950738+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: a47d610a0f4a16803a1d52add742473d8c1c9fb47bb97e5a74429c2e2ee0c049
     name: sentinel
@@ -228,7 +237,7 @@ entries:
     version: 0.27.0
   - apiVersion: v2
     appVersion: 1.26.0
-    created: "2026-12-23T19:33:09.073869+07:00"
+    created: "2026-12-24T07:35:13.950269+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 88edea3c1d58dae06ff4615771cc153ab4584de07b6ee408e49d1dbc11af47d5
     name: sentinel
@@ -237,7 +246,7 @@ entries:
     version: 0.26.0
   - apiVersion: v2
     appVersion: 1.25.0
-    created: "2026-12-23T19:33:09.073439+07:00"
+    created: "2026-12-24T07:35:13.949813+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 1b13ea901d98e1ebaf2a0be4be19c49116ef2c0df1ac23e9a58ff013ace2c895
     name: sentinel
@@ -246,7 +255,7 @@ entries:
     version: 0.25.0
   - apiVersion: v2
     appVersion: 1.24.0
-    created: "2026-12-23T19:33:09.073043+07:00"
+    created: "2026-12-24T07:35:13.949227+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 0e84e2e805f17bef21b5c885dd243a8a10a56388bd2eea30b642801da557ebaa
     name: sentinel
@@ -255,7 +264,7 @@ entries:
     version: 0.24.0
   - apiVersion: v2
     appVersion: 1.23.0
-    created: "2026-12-23T19:33:09.07263+07:00"
+    created: "2026-12-24T07:35:13.948625+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 6b9c0258168b96e7a52860ea09a599af8464fb3f20d405262464cfdcd9633c00
     name: sentinel
@@ -264,7 +273,7 @@ entries:
     version: 0.23.0
   - apiVersion: v2
     appVersion: 1.22.0
-    created: "2026-12-23T19:33:09.072223+07:00"
+    created: "2026-12-24T07:35:13.948244+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 5769c502a09639340f7601b9c7ed74ec655b00c3f7a109f435debd36188c1b21
     name: sentinel
@@ -273,7 +282,7 @@ entries:
     version: 0.22.0
   - apiVersion: v2
     appVersion: 1.21.0
-    created: "2026-12-23T19:33:09.071305+07:00"
+    created: "2026-12-24T07:35:13.947855+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 65252e900e9f7a18688256d24465f3d1fa7cf54f80324ec1a8f3818bff82a20c
     name: sentinel
@@ -282,7 +291,7 @@ entries:
     version: 0.21.0
   - apiVersion: v2
     appVersion: 1.20.0
-    created: "2026-12-23T19:33:09.07089+07:00"
+    created: "2026-12-24T07:35:13.947483+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 957942d0f4ff044a35866294b38c6dab88713e2d8d46a0a99d2fccafe40060fa
     name: sentinel
@@ -291,7 +300,7 @@ entries:
     version: 0.20.0
   - apiVersion: v2
     appVersion: 1.19.0
-    created: "2026-12-23T19:33:09.070082+07:00"
+    created: "2026-12-24T07:35:13.94668+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: a5677082f8e05a874a2630726b84c49791f872d30dbd8404699620618138d1ca
     name: sentinel
@@ -300,7 +309,7 @@ entries:
     version: 0.19.0
   - apiVersion: v2
     appVersion: 1.18.0
-    created: "2026-12-23T19:33:09.069635+07:00"
+    created: "2026-12-24T07:35:13.94624+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 1b4c210ebca94f583a5c879cb4097e88c572bbc1f145351d173a5a614433982a
     name: sentinel
@@ -309,7 +318,7 @@ entries:
     version: 0.18.0
   - apiVersion: v2
     appVersion: 1.17.0
-    created: "2026-12-23T19:33:09.069216+07:00"
+    created: "2026-12-24T07:35:13.94583+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 3e00e498389be818786a4c4fcc8e1f773181216d1a29e6488422f3eed4d7426e
     name: sentinel
@@ -318,7 +327,7 @@ entries:
     version: 0.17.0
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-23T19:33:09.068782+07:00"
+    created: "2026-12-24T07:35:13.945394+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 74e7c0d93ba4881cacca3039871972f63d3f0ccb8ebe628977ba681c45ec0e39
     name: sentinel
@@ -327,7 +336,7 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: 1.15.0
-    created: "2026-12-23T19:33:09.068367+07:00"
+    created: "2026-12-24T07:35:13.944981+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 47c51222e29d561f94e6ebfdf06dc5e8ba554b79d400be6a27c89a042f4b77a2
     name: sentinel
@@ -336,7 +345,7 @@ entries:
     version: 0.15.0
   - apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-12-23T19:33:09.067931+07:00"
+    created: "2026-12-24T07:35:13.944529+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 9ab4d8e070a2e80a6e0b54d7be1ea0a786a4389718dbbd98c0434906a966509c
     name: sentinel
@@ -345,7 +354,7 @@ entries:
     version: 0.14.0
   - apiVersion: v2
     appVersion: 1.13.1
-    created: "2026-12-23T19:33:09.067532+07:00"
+    created: "2026-12-24T07:35:13.944128+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 2daa6407d9d5107afdaf5da554183462f3c523eb212b89000b6ff29f7d866dea
     name: sentinel
@@ -354,7 +363,7 @@ entries:
     version: 0.13.1
   - apiVersion: v2
     appVersion: 1.13.0
-    created: "2026-12-23T19:33:09.067087+07:00"
+    created: "2026-12-24T07:35:13.943689+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: ffe563e220dfbd6703614589058057963b04d6496950d86108cd06d81a7bbef0
     name: sentinel
@@ -363,7 +372,7 @@ entries:
     version: 0.13.0
   - apiVersion: v2
     appVersion: 1.12.0
-    created: "2026-12-23T19:33:09.066683+07:00"
+    created: "2026-12-24T07:35:13.943209+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 8e8c8070b134c62827469b394094bb517fe6a50ddfbc7718a87a8aadaf4a9837
     name: sentinel
@@ -372,7 +381,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: 1.11.0
-    created: "2026-12-23T19:33:09.066225+07:00"
+    created: "2026-12-24T07:35:13.9427+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: fe2a8bd6ed0561f73355518ead80a0e425942f86cb8d0eb492daed10f7d2e9a8
     name: sentinel
@@ -381,7 +390,7 @@ entries:
     version: 0.11.1
   - apiVersion: v2
     appVersion: 1.11.0
-    created: "2026-12-23T19:33:09.06578+07:00"
+    created: "2026-12-24T07:35:13.941417+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: d51b3fa28ce383004d9533a92a72c47150ea664f336b79cfacaacb0044ecf2b5
     name: sentinel
@@ -390,7 +399,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: 1.10.2
-    created: "2026-12-23T19:33:09.065264+07:00"
+    created: "2026-12-24T07:35:13.940894+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 731c4ef9f82fb1d42fe83cb101dd4bd9008d7a4dbf2d6577da0e1bd81bb8ba41
     name: sentinel
@@ -399,7 +408,7 @@ entries:
     version: 0.10.2
   - apiVersion: v2
     appVersion: 1.10.1
-    created: "2026-12-23T19:33:09.06484+07:00"
+    created: "2026-12-24T07:35:13.940397+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 907c449a67eb8ebfd06d8984f97aa3f69d3e46e5913476e6de9219556a1850ea
     name: sentinel
@@ -408,7 +417,7 @@ entries:
     version: 0.10.1
   - apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-23T19:33:09.063633+07:00"
+    created: "2026-12-24T07:35:13.939876+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 34a19fef33eb7a4c812e1385dcd551a35f8a8c589bafdc8cc0e013ed2fee9111
     name: sentinel
@@ -417,7 +426,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: 1.9.1
-    created: "2026-12-23T19:33:09.088814+07:00"
+    created: "2026-12-24T07:35:13.96412+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 189d516961ad9e54f2afed07dc3d53a7b30f9d86bd560546c3b57046229f8cf3
     name: sentinel
@@ -426,7 +435,7 @@ entries:
     version: 0.9.1
   - apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-23T19:33:09.088543+07:00"
+    created: "2026-12-24T07:35:13.963854+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: da1d5a0c9fc143320aa52f2bd99e1906d7242c78e0f4fcd16ce34b45e3a8373f
     name: sentinel
@@ -435,7 +444,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: 1.8.2
-    created: "2026-12-23T19:33:09.088238+07:00"
+    created: "2026-12-24T07:35:13.963559+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: edb4ea3079136d1ce8d2de935924b3dd235a5ce68de08d9791afbe9fa19c89b1
     name: sentinel
@@ -444,7 +453,7 @@ entries:
     version: 0.8.3
   - apiVersion: v2
     appVersion: 1.8.2
-    created: "2026-12-23T19:33:09.087955+07:00"
+    created: "2026-12-24T07:35:13.963277+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 44476cd901d31aa8a3eb2e886b0dbccf6775596a4b508b17434710c00fbf5f6a
     name: sentinel
@@ -453,7 +462,7 @@ entries:
     version: 0.8.1
   - apiVersion: v2
     appVersion: 1.8.1
-    created: "2026-12-23T19:33:09.087666+07:00"
+    created: "2026-12-24T07:35:13.962983+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 5a6f99a12be2942c24c7961f9da8ae90bfd71a760e20f8b11c819bfebcd16256
     name: sentinel
@@ -462,7 +471,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-23T19:33:09.087408+07:00"
+    created: "2026-12-24T07:35:13.962708+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 8fc283dbbce83dd02520232027dc4f0919c86dd784a8f1fc678c347108c6fa30
     name: sentinel
@@ -471,7 +480,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-23T19:33:09.087111+07:00"
+    created: "2026-12-24T07:35:13.962359+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: d62502f7822803eba0111aed8d8ab6752c1cd58b28569d38d7f3d3588f11c4b9
     name: sentinel
@@ -480,7 +489,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 1.5.0
-    created: "2026-12-23T19:33:09.086851+07:00"
+    created: "2026-12-24T07:35:13.961992+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 40672cc435328ca770d1aea1c25b9100cae2a69b1bf30f08061569bf1da390f2
     name: sentinel
@@ -489,7 +498,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: 1.4.0
-    created: "2026-12-23T19:33:09.082847+07:00"
+    created: "2026-12-24T07:35:13.958127+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 0adb28b1394999dd6f459709faebddf2fe7c03e1467a69f733b9410f1064b879
     name: sentinel
@@ -498,7 +507,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-23T19:33:09.075722+07:00"
+    created: "2026-12-24T07:35:13.952373+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: c4d868e508a3c1e59e5b72ea6e6067ef0cd9eff5ad7fb9d78a70c2cf012aa647
     name: sentinel
@@ -507,7 +516,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-23T19:33:09.070465+07:00"
+    created: "2026-12-24T07:35:13.947047+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: b1c72682872b0503ea6d5e9dfbd8a261de5ab958574a77dabd637b26195acd08
     name: sentinel
@@ -516,11 +525,11 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-23T19:33:09.062957+07:00"
+    created: "2026-12-24T07:35:13.939358+07:00"
     description: A Helm chart for ALTCHA Sentinel
     digest: 3630076c94376669de043042e5dfa046bf76b6974b4ba2a73235768c5bf026da
     name: sentinel
     urls:
     - https://altcha-org.github.io/helm-charts/sentinel-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-23T19:33:09.062034+07:00"
+generated: "2026-12-24T07:35:13.937785+07:00"
